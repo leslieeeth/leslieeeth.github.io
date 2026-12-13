@@ -9,8 +9,8 @@ const inBase = n => tr('¥','$')+money(n);
 const film=$('#film');
 const home=$('#home');
 const cinema=$('#cinema');
-// Public destinations only. Replace the GitHub home page when the repository is ready.
-const publicLinks={github:'https://github.com/',blog:'https://leslieeeth.github.io/'};
+// GitHub currently hosts the open-source CSV connectors.
+const publicLinks={github:'https://github.com/leslieeeth/incake-connectors',blog:'https://leslieeeth.github.io/'};
 all('[data-link]').forEach(link=>{
  const url=publicLinks[link.dataset.link];
  if(!url)return;
