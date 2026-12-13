@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>incake — Accounting, made personal.</title>
+  <meta name="description" content="导入银行、支付平台、证券和加密资产账单，统一折算多币种余额。用复式记账与权责发生制管理个人财务。">
+  <link rel="icon" type="image/svg+xml" href="assets/incake-mark.svg">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="mobile.css">
+  <link rel="stylesheet" href="cinema.css">
+  <link rel="stylesheet" href="reports.css">
+  <script defer src="icons.js"></script>
+  <script defer src="assets/demo-usd.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="examples.js"></script>
+  <script defer src="reports.js"></script>
+  <script defer src="cinema.js"></script>
+</head>
+<body>
+<header class="mast">
+  <div class="mastInner">
+    <a class="brand" href="#home" aria-label="incake"><img alt="" src="assets/incake-mark.svg">incake</a>
+    <div class="navActions">
+      <div class="lang" role="group" aria-label="语言 / Language">
+        <button lang="zh-CN" data-lang="zh-CN" aria-pressed="true">中文</button>
+        <button lang="en" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="githubAction" data-link="github" lang="en" target="_blank" rel="noopener noreferrer">To GitHub <i data-icon="ArrowUpRight"></i></a>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="home" class="opening">
+    <div class="pinned">
+      <h1 lang="en">Accounting,<br>made <em>personal.</em></h1>
+      <div class="cue" aria-hidden="true"><i data-icon="ChevronDown"></i></div>
+      <div id="cinema" aria-hidden="true" inert>
+        <video id="film" preload="metadata" muted playsinline disablepictureinpicture aria-label="incake"></video>
+        <div id="film-tools">
+          <button id="toggle-film" aria-label="播放">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path class="pauseIcon" d="M4 2h4v16H4zM12 2h4v16h-4z"/><path class="playIcon" d="M4 2v16l14-8z"/></svg>
+          </button>
+          <input id="seek-film" type="range" min="0" max="50" value="0" step=".01" aria-label="影片进度">
+          <time id="time-film">0:00 / 0:50</time>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="accounts" class="wrap duo">
+    <div class="accountCopy">
+      <h2 data-en="All your currencies in one place.">多币种账户，统一管理。</h2>
+      <p class="introText" data-en="Import bank, wallet, brokerage and crypto statements. See balances and holdings in one currency.">导入银行、支付平台、券商和加密资产交易所的账单，统一折算余额和持仓市值。</p>
+    </div>
+    <div class="accountList">
+      <div class="between panelTitle"><h3 data-en="My accounts">我的账户</h3><span data-en="Value in USD">折合人民币</span></div>
+      <div id="groups"></div>
+    </div>
+  </section>
+  <section class="accounting" id="methods">
+    <div class="wrap">
+      <div class="principle">
+        <h2 data-en="Good accounting isn’t just for businesses.">好的会计方法，不只服务于企业。</h2>
+        <p class="introText" data-en="incake brings double-entry bookkeeping and accrual accounting to your personal finances. See how each transaction affects your income, expenses, assets and liabilities.">incake 将复式记账与权责发生制用于个人财务，记录每笔交易对收入、费用、资产和负债的影响。</p>
+      </div>
+      <div class="cases">
+        <article class="case" id="subscription">
+          <div class="story">
+            <span class="eyebrow" data-en="Prepaid expenses">预付费用</span>
+            <h3 data-en="A year paid upfront. One month at a time.">年费一次支付，按月计入费用。</h3>
+            <p data-en="You pay $199.99 for a year of service. The first month costs $16.67. The remaining $183.32 is still an asset.">当天支付 1,440 元，买到一整年的服务。第一个月只花了 120 元，余下的 1,320 元仍是你的资产。</p>
+          </div>
+          <div class="example" id="prepaid"></div>
+        </article>
+        <article class="case" id="depreciation">
+          <div class="story">
+            <span class="eyebrow" data-en="Depreciation">固定资产</span>
+            <h3 data-en="Same computer. Different monthly costs.">同一台电脑，两种折旧方案。</h3>
+            <p data-en="Buying a computer turns $3,600 in cash into an asset you’ll use for three years. Spread the cost evenly or take more depreciation in the early months.">花 18,000 元买电脑，存款变成了一台能用三年的设备。成本可以平均分到每个月，也可以在使用初期多分摊一些。</p>
+          </div>
+          <div class="example" id="asset"></div>
+        </article>
+        <article class="case" id="receivable">
+          <div class="story">
+            <span class="eyebrow" data-en="Receivables">个人往来</span>
+            <h3 data-en="See what’s still owed after each repayment.">分次还款，逐笔冲减应收款。</h3>
+            <p data-en="You cover a friend’s $500 hotel bill. After a $200 repayment, $300 is still due. Neither payment changes your income or expenses.">替朋友垫付 5,000 元房费，朋友先还了 2,000 元。还有 3,000 元待收。垫付不算消费，收回的钱也不算收入。</p>
+          </div>
+          <div class="example" id="debt"></div>
+        </article>
+        <article class="case" id="currency">
+          <div class="story">
+            <span class="eyebrow" data-en="Currency exchange">跨币种换汇</span>
+            <h3 data-en="Two currencies. One exchange. Fees shown separately.">换汇本金和手续费分开记录。</h3>
+            <p data-en="incake matches both sides of a Wise conversion. The HK$7,800 you exchanged is now US$1,000 in your account.">7,800 港元换成了 1,000 美元，仍是你的钱。incake 匹配同一笔换汇的两条流水，只有手续费计入支出。</p>
+          </div>
+          <div class="example" id="exchange"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="close" class="wrap closing">
+    <div class="sectionHead">
+      <h2 data-en="Add entries anytime. Close monthly.">随时补记，按月结账。</h2>
+    </div>
+    <div class="closeContent">
+      <div class="stages">
+        <button data-step="0" aria-pressed="true"><b data-en="During the month">月中补记</b><span data-en="Record a team lunch before the statement arrives.">账单还没出，可以先记下工作餐费。</span></button>
+        <button data-step="1" aria-pressed="false"><b data-en="At month-end">月底核对</b><span data-en="Link the Alipay charge to your earlier entry so it counts only once.">导入支付宝账单，关联之前的记录，同一笔餐费只算一次。</span></button>
+        <button data-step="2" aria-pressed="false"><b data-en="After closing">结账后更正</b><span data-en="If the meal is reimbursable, preview the change before updating the report.">后来得知餐费可以报销，确认更正前能先看到报表变化。</span></button>
+      </div>
+      <div class="example" id="flow"></div>
+    </div>
+  </section>
+  <section id="reports">
+    <div class="wrap reportsWrap">
+      <div class="reportIntro">
+        <h2 data-en="Four financial statements every month.">月结后自动生成
+四张财务报表。</h2>
+        <div id="reportTabs" role="group" aria-label="财务报表"></div>
+      </div>
+      <div id="paper" aria-live="polite"></div>
+    </div>
+  </section>
+  <section class="wrap faq" id="faq"><h2 data-en="Questions">常见问题</h2><div id="questions"></div></section>
+</main>
+<footer class="wrap">
+  <span>© incake</span>
+  <nav class="footerLinks" lang="en" aria-label="incake">
+    <button id="openAbout" aria-haspopup="dialog" aria-controls="about">About</button>
+    <a data-link="github" target="_blank" rel="noopener noreferrer">GitHub <i data-icon="ArrowUpRight"></i></a>
+    <a data-link="blog" href="/">Blog</a>
+  </nav>
+  <a id="backTop" href="#home" aria-label="回到顶部"><i data-icon="ArrowUp"></i></a>
+</footer>
+<dialog id="about" aria-labelledby="aboutTitle">
+  <form method="dialog"><button id="closeAbout" aria-label="关闭"><i data-icon="X"></i></button></form>
+  <h2 id="aboutTitle" data-en="About incake">关于 incake</h2>
+  <p data-en="incake is an independent desktop app for personal finances. It grew out of a question we kept coming back to at the end of each month.">incake 是一款独立开发的个人财务管理软件。它的起点，是每到月底都会遇到的一个问题。</p>
+  <p class="aboutQuestion" data-en="Why did my bank balance and my net worth change by different amounts?">为什么账户余额的变化，和净资产的变化不同？</p>
+  <p data-en="A payment might buy a year of service, cover a friend’s bill or move cash into an investment. incake follows each transaction from your statements to your monthly reports.">同样一笔付款，可能买了一整年的服务，可能是替朋友垫款，也可能变成了投资。incake 把这些变化从账单一直记录到月末的财务报表里。</p>
+</dialog>
+</body>
+</html>

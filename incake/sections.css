@@ -1,0 +1,54 @@
+h4{font-size:21px;font-weight:570;line-height:1.24;letter-spacing:-.028em;margin:0 0 3px}
+.header{gap:14px}
+.header .row{gap:14px}
+.tile{flex:none;width:50px;height:50px;display:grid;place-items:center;background:#edf4ec;border-radius:15px;color:var(--jade);font-size:24px}
+select{border:none;background:#e9f3e6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5 8 5 5 5-5' fill='none' stroke='%23346443' stroke-width='2'/%3E%3C/svg%3E") right 11px center/17px no-repeat;color:#2a5638;padding:11px 36px 11px 16px;appearance:none;-webkit-appearance:none;border-radius:12px;font-size:15px;font-weight:545;line-height:1.4;max-width:48%}
+.blocks{height:91px;display:flex;align-items:end;gap:5px;margin:34px 0 9px}
+#asset .blocks{gap:3px}
+.blocks button{min-width:0;height:100%;flex:1;display:flex;align-items:flex-end}
+.blocks i{display:block;width:100%;border-radius:5px;background:#daeada;transition:height .38s,background .18s;transform-origin:bottom}
+.blocks .past i{background:#b2d2b6}
+.blocks button:hover i{background:#80b28c}
+.blocks button[aria-pressed=true] i{background:var(--jade)}
+.dates{font-size:14px;color:#627167;letter-spacing:-.01em}
+.timeline{display:block;width:100%;height:30px;padding:0;margin:6px 0 0;appearance:none;-webkit-appearance:none;border:0;background:transparent;accent-color:#397750}
+.timeline::-webkit-slider-runnable-track{height:5px;background:linear-gradient(to right,#71a180 var(--fill,0%),#e3ebe3 var(--fill,0%));border-radius:9px}
+.timeline::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:18px;height:18px;border:3px solid white;border-radius:50%;background:#397750;margin-top:-6.5px;box-shadow:0 1px 5px #25352c3b}
+.timeline::-moz-range-track{border-radius:8px;height:5px;background:#e3ebe3}
+.timeline::-moz-range-progress{height:5px;background:#71a180}
+.timeline::-moz-range-thumb{background:#397750;border:3px solid white;border-radius:50%}
+.output{margin-top:22px;align-items:baseline;gap:16px}
+.number{white-space:nowrap;display:block;font-size:clamp(26px,2.42vw,36px);font-weight:570;letter-spacing:-.045em;line-height:1.25;margin-top:3px}
+.output>div:first-child .number{color:#316c46}
+.output>div:last-child{text-align:right}
+.number small{font-weight:480;letter-spacing:0;color:#63746a;font-size:14px}
+.moneyRow{margin-top:38px;font-weight:490}
+.moneyRow strong{font-size:24px;letter-spacing:-.025em;font-weight:555}
+#debt .timeline{margin:12px 0 2px}
+#debt .output{margin-top:35px}
+.legs{display:grid;grid-template-columns:1fr 40px 1fr;align-items:center;justify-items:center;gap:8px;margin:35px 0 29px}
+.legs>div{width:100%;text-align:center;background:#f4f7f4;border-radius:15px;padding:21px 10px}
+.legs .number{font-size:clamp(20px,1.84vw,28px)}
+.legs .ico{font-size:24px;color:#698870}
+.legs small{font-size:13px}
+.closing{padding:clamp(90px,10vw,146px) 0}
+.sectionHead{text-align:center}
+.sectionHead p{font-size:clamp(19px,1.65vw,25px);letter-spacing:-.016em;line-height:1.5}
+.closeContent{grid-template-columns:1fr 1.35fr;background:#f4f7f4;border-radius:28px;padding:60px 7%;margin-top:53px;gap:9%}
+.stages{display:grid;gap:31px}
+.stages button{display:grid;text-align:left;gap:8px}
+.stages b{font-weight:585;font-size:22px;letter-spacing:-.017em}
+.stages span{color:#5f6b63;line-height:1.68;font-size:16px;font-weight:450}
+.stages button[aria-pressed=true] b{color:var(--jade)}
+#flow{padding:32px 35px}
+#flow h3{margin-top:18px;font-size:27px}
+.status{background:var(--green);color:#235633;font-size:14px;border-radius:9px;padding:5px 11px}
+.entries{display:grid;gap:18px;padding:30px 0 36px}
+.entries span{font-size:16px;color:#607267}
+.entries b{font-size:17px;letter-spacing:-.015em;font-weight:570}
+.total{gap:10px;font-size:16px}
+.total .number{color:#326e47;font-size:31px}
+.foot{margin-top:34px;display:flex;justify-content:flex-end}
+#stepNext{padding:11px 17px;display:flex;align-items:center;gap:9px;color:white;background:#254a32;font-weight:510;border-radius:28px;font-size:14px}
+#stepNext:hover{background:#35764b}
+

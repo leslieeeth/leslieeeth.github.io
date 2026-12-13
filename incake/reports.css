@@ -1,0 +1,60 @@
+#reports{background:#f3f7f3;padding-block:clamp(88px,9vw,135px)}
+.reportsWrap{display:grid;grid-template-columns:.89fr 1.03fr;gap:9%;align-items:center}
+.reportIntro h2{line-height:1.2;font-size:clamp(36px,3.62vw,52px);letter-spacing:-.045em;white-space:pre-line}
+#reportTabs{margin:34px 0 0;display:grid;gap:6px}
+#reportTabs button{display:flex;align-items:center;justify-content:space-between;width:100%;padding:10px 0;text-align:left;gap:13px;letter-spacing:-.02em;font-size:clamp(17px,1.35vw,21px);color:#57675d}
+#reportTabs .ico{opacity:0;transform:translateX(-9px);transition:opacity .3s,transform .35s}
+#reportTabs button[aria-pressed=true],#reportTabs button:hover{color:#24613c}
+#reportTabs button[aria-pressed=true]{font-weight:620}
+#reportTabs button[aria-pressed=true] .ico,#reportTabs button:hover .ico{opacity:1;transform:none}
+#paper{background:#fff;border-radius:19px;font-variant-numeric:tabular-nums;padding:38px 42px;box-shadow:0 26px 62px -28px #23443429,0 2px 5px #1c392809}
+.paperTop{font-size:15px;color:#657268}
+#paper .between{gap:16px}
+.reportRows{margin-top:22px;min-height:287px;display:grid;grid-auto-rows:1fr}
+.reportRows .between{min-height:35px;letter-spacing:-.014em}
+.reportRows span{color:#49564c;font-size:17px}
+.reportRows b{font-weight:540;letter-spacing:-.018em;font-size:17px}
+#paper .sum{margin-top:22px;color:#245936;font-size:17px;font-weight:590}
+#paper .sum b{font-size:26px;font-weight:585;letter-spacing:-.04em;white-space:nowrap}
+#paper .sum span{line-height:1.25}
+.faq{padding-top:clamp(90px,9vw,138px)}
+.principle .eyebrow{display:block;color:var(--jade);font-weight:560;font-size:clamp(17px,1.38vw,21px);margin-bottom:12px;letter-spacing:.02em}
+html[lang="zh-CN"] .story h3{letter-spacing:-.035em}
+html[lang="zh-CN"] .principle h2{font-size:clamp(30px,4vw,56px)}
+@media(max-width:1060px){
+ .reportsWrap{grid-template-columns:.87fr 1.13fr;gap:6%}
+ #paper{padding:28px 27px}
+}
+@media(max-width:900px){
+ .reportsWrap{display:block}
+ #reportTabs{grid-template-columns:1fr 1fr;margin:24px 0 18px;gap:4px 10px}
+ #reportTabs button{border-radius:11px;padding:10px 9px;font-size:15px;justify-content:center;text-align:center}
+ #reportTabs button[aria-pressed=true]{background:#deeddb}
+ #reportTabs .ico{display:none}
+ #paper{padding:25px 28px}
+ .reportRows{min-height:245px;margin:14px 0 0}
+ .reportRows span,.reportRows b{font-size:16px}
+ #paper .sum{margin-top:14px}
+}
+@media(max-width:600px){
+ #reports{padding:64px 0}
+ .reportIntro h2{font-size:min(9vw,36px)}
+ #reportTabs{gap:4px;margin-bottom:15px}
+ #reportTabs button{font-size:14px;padding:9px 1px}
+ #paper{padding:21px 19px}
+ .paperTop{font-size:12px}
+ #paper .between{gap:9px}
+ .reportRows{min-height:224px}
+ .reportRows .between{min-height:32px}
+ .reportRows span,.reportRows b{font-size:14px}
+ #paper .sum{font-size:14px}
+ #paper .sum b{font-size:21px}
+ .faq{padding-top:70px}
+ .principle .eyebrow{font-size:15px}
+ html[lang="zh-CN"] .principle h2{font-size:min(7.9vw,34px)}
+ html[lang="zh-CN"] .story h3{font-size:min(5.8vw,24px)}
+}
+html[lang="zh-CN"] .principle h2{font-size:clamp(36px,4vw,55px)}
+@media(max-width:650px){
+ html[lang="zh-CN"] .principle h2{font-size:clamp(27px,7.8vw,40px);max-width:9em}
+}
