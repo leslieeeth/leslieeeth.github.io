@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="canonical" href="https://leslieeeth.github.io/about/">
+  <meta name="description" content="Leslie 的文章、研究和项目。">
+  <meta name="theme-color" content="#f8f8f3">
+  <title>关于 · Leslie</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/css/site.min.ff8b7b479e6bc2b8d054f950bd5a48c722f82ff7977d5aeb112936752fa47355.css">
+  <script>(()=>{const t=document.documentElement,l=matchMedia("(prefers-color-scheme: dark)"),d=matchMedia("(prefers-reduced-motion: reduce)"),i="leslie-home-theme",r={system:"跟随系统",light:"浅色",dark:"深色"};let e="system",n,s;const a=e=>Object.hasOwn(r,e)?e:"system",c=()=>e==="system"?l.matches?"dark":"light":e;try{e=a(localStorage.getItem(i))}catch{}t.dataset.theme=c();function o(){t.dataset.theme=c(),document.querySelector('meta[name="theme-color"]').content=getComputedStyle(t).getPropertyValue("--paper").trim(),n.title="显示模式 · "+r[e],n.setAttribute("aria-label","选择显示模式，当前为"+r[e]),s.forEach(t=>t.setAttribute("aria-pressed",String(e===t.dataset.mode)))}function u(s){e=a(s);try{localStorage.setItem(i,e)}catch{}if(t.dataset.theme===c()||d.matches)return o();if(!document.startViewTransition||!CSS.supports("selector(::view-transition-new(root))")){t.classList.add("fade"),o(),setTimeout(()=>t.classList.remove("fade"),240);return}const r=n.getBoundingClientRect(),l=r.left+r.width/2,u=r.top+r.height/2,h=Math.hypot(Math.max(l,innerWidth-l),Math.max(u,innerHeight-u));t.style.setProperty("--origin",l+"px "+u+"px"),t.style.setProperty("--radius",Math.ceil(h)+"px");const m=document.startViewTransition(o);m.finished.catch(o)}document.addEventListener("DOMContentLoaded",()=>{const r=document.querySelector(".appearance");n=r.querySelector(".theme-trigger");const t=r.querySelector("#theme-options");s=Array.from(t.querySelectorAll("button")),r.hidden=!1,o();function c(e=!1){t.hidden=!0,n.setAttribute("aria-expanded","false"),e&&n.focus({preventScroll:!0})}function d(){t.hidden=!1,n.setAttribute("aria-expanded","true"),s.find(t=>t.dataset.mode===e).focus({preventScroll:!0})}n.addEventListener("click",()=>t.hidden?d():c(!0));for(const e of s)e.addEventListener("click",()=>{c(!0),u(e.dataset.mode)});r.addEventListener("keydown",e=>{if(e.key==="Escape"&&c(!0),e.key==="ArrowDown"||e.key==="ArrowUp"){if(e.preventDefault(),t.hidden)return d();const n=s.indexOf(document.activeElement),o=e.key==="ArrowDown"?1:-1;s[(n+o+s.length)%s.length].focus()}});for(const e of["pointerdown","focusin"])document.addEventListener(e,e=>{!t.hidden&&!r.contains(e.target)&&c()});l.addEventListener("change",()=>{e==="system"&&o()}),window.addEventListener("storage",t=>{if(t.key!==i&&t.key!==null)return;e=a(t.newValue),o()}),window.addEventListener("pageshow",t=>{if(!t.persisted)return;try{e=a(localStorage.getItem(i))}catch{}c(),o()})})})()</script>
+</head>
+<body id="top">
+  <a href="#main" class="skip">跳到正文</a>
+  <header class="masthead">
+  <nav aria-label="主导航">
+    <a class="home-link" href="/" aria-label="回到首页">
+      <img class="avatar day" src="/images/angel.c0fbd9162f08fb9ae8d512eb7b1059b7812580353f599b4aa0dd591f3f72d000.png" width="36" height="36" alt="">
+      <img class="avatar night" src="/images/ame.f9f1c59c300da5d225f4b085aad6acd1eabcb9d183b606e44e34d4f6d8041031.png" width="36" height="36" alt="">
+    </a>
+      <a href="/projects/">项目</a>
+      <a href="/writing/">文章</a>
+      <a href="/about/" aria-current="page">关于</a>
+  </nav>
+  <div class="appearance" hidden>
+  <button type="button" class="theme-trigger" aria-expanded="false" aria-controls="theme-options" aria-label="选择显示模式">
+    <svg aria-hidden="true" class="moon" viewBox="0 0 24 24"><path d="M20.7 14.2A9 9 0 0 1 9.8 3.3a9 9 0 1 0 10.9 10.9Z"/></svg>
+    <svg aria-hidden="true" class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2.8M12 20.2V23M1 12h2.8M20.2 12H23M4.2 4.2l2 2m11.6 11.6 2 2M4.2 19.8l2-2M17.8 6.2l2-2"/></svg>
+  </button>
+  <div id="theme-options" role="group" aria-label="显示模式" hidden>
+    
+    <button type="button" data-mode="system" aria-pressed="false">跟随系统<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9l4 4 8-9"/></svg></button>
+    
+    <button type="button" data-mode="light" aria-pressed="false">浅色<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9l4 4 8-9"/></svg></button>
+    
+    <button type="button" data-mode="dark" aria-pressed="false">深色<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9l4 4 8-9"/></svg></button>
+    
+  </div>
+</div>
+
+</header>
+
+  <main id="main" class="index">
+    
+  <h1>关于</h1>
+  
+<div class="profile">
+  <p><span>我是 Leslie，</span><span>加密资产税务师，</span><span>曾就职于比特大陆。</span></p>
+  <p>我关注税收、法律与技术之间的关系，也对人工智能如何改变知识生产和专业服务感兴趣。<br>这里是我的一些文章、研究和项目。</p>
+  <h2>教育背景</h2>
+  <p class="degrees">中国人民大学，管理学、法学双学士<br>武汉大学，法学硕士</p>
+</div>
+
+  <h2>联系</h2>
+  <div class="contacts">
+  <a href="https://x.com/leslieeeth" target="_blank" rel="noopener noreferrer">
+    <span>X</span><span>@leslieeeth</span>
+  </a>
+  <a href="https://github.com/leslieeeth" target="_blank" rel="noopener noreferrer">
+    <span>GitHub</span><span>leslieeeth</span>
+  </a>
+  <a href="mailto:leslieeeth@proton.me">
+    <span>Email</span><span>leslieeeth@proton.me</span>
+  </a>
+</div>
+
+  </main>
+  <footer class="foot">
+    <a href="/">← 首页</a>
+  <a class="back" href="#top">回到顶部 ↑</a>
+</footer>
+
+</body>
+</html>
